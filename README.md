@@ -1,5 +1,5 @@
 # Sai Eshwar
 
-Founder. Building in stealth.
+Founder, stealth AI company.
 
-[saieshwar.com](https://saieshwar.com)
+[saieshwar.com](https://saieshwar.com) · [X](https://x.com/thesaieshwar) · [LinkedIn](https://www.linkedin.com/in/thesaieshwar)
